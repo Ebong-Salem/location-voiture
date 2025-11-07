@@ -6,7 +6,7 @@ const menu = document.querySelector('.links')
 
 
 
-openMenu:addEventListener('click',()=>{
+openMenu.addEventListener('click',()=>{
     menu.classList.toggle('active')
 })
 
